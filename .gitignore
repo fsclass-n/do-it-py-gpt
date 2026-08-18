@@ -1,0 +1,43 @@
+### Python ###
+# 파이썬 실행 시 생성되는 바이트코드 및 캐시
+__pycache__/
+*.py[cod]
+*$py.class
+
+# 가상 환경 (Virtual Environments)
+venv/
+.venv/
+env/
+bin/
+lib/
+include/
+share/
+
+# 배포 관련 파일
+dist/
+build/
+*.egg-info/
+
+### IDE & Editor ###
+# PyCharm
+.idea/
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# Jupyter Notebook 캐시
+.ipynb_checkpoints
+
+### OS (Operating System) ###
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+desktop.ini
+
+### 환경 변수 및 설정 (보안 주의) ###
+.env
+.venv
+*.log
